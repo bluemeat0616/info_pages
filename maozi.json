@@ -1,0 +1,48 @@
+{
+  "name": "info-pages",
+  "description": "个人信息页面集合 - HIIT计时器和AI素养课程",
+  "version": "1.0.0",
+  "build": {
+    "type": "static",
+    "publicDir": "./"
+  },
+  "routes": [
+    {
+      "path": "/",
+      "file": "index.html"
+    },
+    {
+      "path": "/fitness/hiit",
+      "file": "fitness/hiit/index.html"
+    },
+    {
+      "path": "/fitness/hiit/hiit.html",
+      "file": "fitness/hiit/hiit.html"
+    },
+    {
+      "path": "/sia/ai_capability_level/",
+      "file": "sia/ai_capability_level/index.html"
+    },
+    {
+      "path": "/sia/tech_stack/",
+      "file": "sia/tech_stack/index.html"
+    },
+    {
+      "path": "/study/ai_fluency",
+      "file": "study/ai_fluency/index.html"
+    },
+    {
+      "path": "/study/ai_fluency/core_concepts",
+      "file": "study/ai_fluency/index.html"
+    }
+  ],
+  "redirects": [],
+  "headers": {
+    "/*.html": {
+      "Cache-Control": "public, max-age=3600"
+    },
+    "/assets/*": {
+      "Cache-Control": "public, max-age=31536000, immutable"
+    }
+  }
+}

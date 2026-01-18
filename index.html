@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>工具页面</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fafafa;
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 40px 0;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            font-weight: 300;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border: 1px solid #eee;
+        }
+        
+        h2 {
+            color: #3498db;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            font-weight: 500;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #7f8c8d;
+            margin: 25px 0 15px 0;
+            font-size: 1.2em;
+            font-weight: 500;
+        }
+        
+        ul {
+            list-style: none;
+        }
+        
+        li {
+            margin: 12px 0;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+            transition: transform 0.2s ease;
+        }
+        
+        li:hover {
+            transform: translateX(5px);
+            background: #e8f4fc;
+        }
+        
+        a {
+            color: #2980b9;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        a:hover {
+            color: #e74c3c;
+            text-decoration: underline;
+        }
+        
+        .link-item {
+            display: block;
+            padding: 8px 0;
+        }
+        
+        .deploy {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .deploy a {
+            color: white;
+            font-weight: 600;
+        }
+        
+        .learning {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+        
+        .learning a {
+            color: white;
+            font-weight: 600;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>工具页面</h1>
+    </header>
+
+    <section>
+        <h2>Fitness</h2>
+        <h3>HIIT计时器</h3>
+        <ul>
+            <li><a href="https://bluemeat0616.github.io/info_pages/fitness/hiit" target="_blank">HIIT计时器</a></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>SIA</h2>
+        <ul>
+            <li><a href="https://bluemeat0616.github.io/info_pages/sia/ai_capability_level/" target="_blank">AI能力层级：模型能力与工具能力区分指南</a></li>
+            <li><a href="https://bluemeat0616.github.io/info_pages/sia/tech_stack/" target="_blank">大模型项目开发技术栈推荐</a></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Study</h2>
+        <h3>Anthropic AI素养课程</h3>
+        <ul>
+            <li><a href="https://bluemeat0616.github.io/info_pages/study/ai_fluency" target="_blank">天工总结报告</a></li>
+            <li><a href="https://bluemeat0616.github.io/info_pages/study/ai_fluency/core_concepts" target="_blank">Core Concepts</a></li>
+            <li><a href="https://bluemeat0616.github.io/info_pages/study/ai_fluency" target="_blank">AI素养课程核心概念</a></li>
+        </ul>
+    </section>
+
+    <section class="deploy">
+        <h2>deploy</h2>
+        <ul>
+            <li><a href="https://app.netlify.com/" target="_blank">Netlify部署平台</a></li>
+        </ul>
+    </section>
+
+    <section class="learning">
+        <h2>学习素材</h2>
+        <ul>
+            <li><a href="https://mp.weixin.qq.com/s/mUThidjurJkLauQDU8ceCQ" target="_blank">【教程】必须收藏的4段Prompt提示词</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/xG76nvLGZDDoBrS7f2Grhw" target="_blank">【教程】神级提示词生成杂志级网页</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/XSX0FtZV_H79xpQsB820eA" target="_blank">一段提示词生成炫酷知识卡图</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/Cz4Xwsa5ZS6tW-H5YdQzSw" target="_blank">【教程】一个提示词生成29种排版风格</a></li>
+            <li><a href="https://yaojingang.feishu.cn/docx/ER4rdSlvcofCtQxttSac2Xc4nGd" target="_blank">用AI解决100个问题【提示词合集】</a></li>
+            <li><a href="https://mp.weixin.qq.com/s/GtI2LZ0ltlTiVX4Ty7n9AQ" target="_blank">【教程】一个Prompt让你实现大字封面自由</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>简约设计 · 专注于内容</p>
+    </footer>
+</body>
+</html>

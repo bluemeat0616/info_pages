@@ -1,2 +1,4 @@
 .idea
 config_info.md
+secrets/
+!secrets/配置key.md

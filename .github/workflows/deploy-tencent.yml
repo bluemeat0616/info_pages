@@ -52,20 +52,26 @@ jobs:
             # Create target directory if it doesn't exist
             mkdir -p /root/projects/info_pages
             
-            # Check if container exists and remove it
-            if [ "$(docker ps -aq -f name=info_pages_container)" ]; then
-                docker stop info_pages_container
-                docker rm info_pages_container
+            # Check if container is running
+            if [ "$(docker ps -q -f name=info_pages_container)" ]; then
+                echo "Container is running. Reloading Nginx..."
+                docker exec info_pages_container nginx -s reload
+            else
+                echo "Container not running (or stopped). Starting new container..."
+                # Remove if exists but stopped
+                if [ "$(docker ps -aq -f name=info_pages_container)" ]; then
+                    docker rm info_pages_container
+                fi
+                
+                # Run new container
+                docker run -d \
+                  --name info_pages_container \
+                  --restart always \
+                  -p 8070:80 \
+                  -v /root/projects/info_pages:/usr/share/nginx/html \
+                  -v /root/projects/info_pages/nginx.conf:/etc/nginx/nginx.conf:ro \
+                  nginx:alpine
             fi
-            
-            # Run new container
-            docker run -d \
-              --name info_pages_container \
-              --restart always \
-              -p 8070:80 \
-              -v /root/projects/info_pages:/usr/share/nginx/html \
-              -v /root/projects/info_pages/nginx.conf:/etc/nginx/nginx.conf:ro \
-              nginx:alpine
               
             # Clean up unused images
             docker image prune -f
